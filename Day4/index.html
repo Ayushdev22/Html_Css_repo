@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sumbit_Form</title>
+</head>
+<body>
+    <form action="/server">
+        <div>
+           <label for="name">Name:</label>
+           <input type="text" id="name" >
+        </div>
+        <div>
+           <label for="">Sex:</label>
+           <label for="male">Male</label>
+           <input type="radio" id="male" name="sex" value="male">
+           <label for="female">Female</label>
+           <input type="radio" id="female" name="sex" value="female">
+        </div>
+        <div>
+            <label for="country">Country:</label>
+            <select name="country" id="country">
+               <option value="">Select an option</option>
+               <option value="india">india</option>
+               <option value="nepal">nepal</option>
+               <option value="uk">uk</option>
+               <option value="japan">Japan</option>
+               <option value="usa">Usa</option>
+            </select>
+        </div>
+        <div>
+            <label for="text">Message:</label><br>
+            <textarea name="texts" id="text" cols="30" rows="5"></textarea>
+        </div>
+        <div>
+            <label for="choose">Subscribe</label>
+            <input type="checkbox" id="choose" name="textbox" value="yes">
+        </div>
+        <button>Sumbit</button>
+    </form>
+
+</body>
+</html>
