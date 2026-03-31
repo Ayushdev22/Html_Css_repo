@@ -47,7 +47,7 @@
 #myPic {
   width: 200px;
   height: 200px;
-  background: pink;
+  background: rgb(56, 48, 49);
   background-image: url(ayush.jpg);
   background-size: cover;
   opacity: 50%;
